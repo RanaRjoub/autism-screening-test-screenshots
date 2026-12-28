@@ -1,3 +1,3 @@
 # Profile menu
 
-Screenshots of the profile menu test cases.
+- [TC-15: Logout](TC-15.md)
